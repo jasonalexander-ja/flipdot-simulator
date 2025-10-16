@@ -4,7 +4,6 @@ use mosquitto_rs::{Client, QoS, Event};
 
 const RAW: &'static str = "nh/flipdot/comfy/raw";
 
-// 172.18.91.22
 #[tokio::main]
 async fn main() -> Result<(), mosquitto_rs::Error> {
 
